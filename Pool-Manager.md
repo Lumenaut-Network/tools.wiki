@@ -94,7 +94,7 @@ The exclusions list is an important tool, it allows you to specify accounts that
 The `transaction results` file format that is saved at the end of each execution is already in the correct format that will be understood by the exclusions list, so you can simply copy and paste it in there
 
 If you would rather edit an exclusions list manually you can follow this format:
-```json
+```
 {
     // These nodes are all the exclusion list cares about.
     // You can use a partial transaction result here to recover from a payment run that did not fully complete!
@@ -105,6 +105,7 @@ If you would rather edit an exclusions list manually you can follow this format:
     ]
 }
 ```
+**NOTE** You can use C style comments in the json, it will not prevent parsing
 
 ## Rerouting List
 The rerouting list allows you to reroute a voter's account to a different payment destination. Someone might ask you for example to count their votes, but pay their inflation to a different address. Whether you want to offer this service or not is up to you. 
@@ -124,6 +125,7 @@ This is the format that the rerouting list understands:
     ]
 }
 ```
+**NOTE** You can use C style comments in the json, it will not prevent parsing
 
 # Executing a Transaction Plan
 So, you made it to the execution. Here you are just greeted with a friendly reminder that you should not attempt to forcibly interrupt the operation until it's completed, and given the last chance of going back to double check your transaction plan.
