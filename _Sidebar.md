@@ -1,4 +1,4 @@
-- [User Manual](#user-manual)
+- [Manager User's Manual](#user-manual)
 - [Fetch required data](#fetch-required-data)
   * [Main window](#main-window)
   * [Settings](#settings)
