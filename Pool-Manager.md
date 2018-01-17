@@ -72,7 +72,19 @@ If everything goes well, you should see this:
 It's not time to push the big button and build a transaction plan!
 
 # Building a Transaction Plan
-The `Transaction Plan` serves as a snapshot point, once generated it will represent a plan of the amount you will pay to each voter, and who receives that money.
+The `Transaction Plan` serves as a snapshot point, once generated it will represent a plan of the amount you will pay to each voter, and who receives that money. This allows us to recover from a partial execution if, for example, something as bad as losing internet connection happens while you're executing it. More on this later!
+
+Here is an overview of its interface:
+1. Inflation amount: This field represents the amount of inflation you are paying, it's expressed in XLM and must be a decimal number, such as `123.0` or `123.23423`. Several checks are in place to make sure you can't screw this up by mistake (such as specifying an amount that's above the current pool's balance, or simply inputting the wrong text).
+1. Transaction builder: This is usually your second interaction in this window, once you've specified the inflation amount you'll want to build the transaction plan and check it's data (see #8 after you've built a plan)
+1. This is the signing key to execute the transactions, until you specify this you will not be able to execute.
+1. The execution button: will only proceed if you have built a valid plan and provided a signing key
+1. Force the current plan to be saved to the data folder (**optional**, the plan is automatically saved when you push the "EXECUTE TRANSACTIONS" button)
+1. Save the current contents of the rerouting list. Useful if you always have the same reroutes and don't want to input them every time.
+1. Save the exclusions list. Same functionality as the reroutes, if you have default exclusions you can permanently save them after you've made changes.
+
+1.
+![Transaction Planner](https://i.imgur.com/jZQw8Id.png)
 
 # Executing a Transaction Plan
 
