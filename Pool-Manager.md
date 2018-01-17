@@ -112,7 +112,7 @@ The rerouting list allows you to reroute a voter's account to a different paymen
 **IMPORTANT NOTE** The rerouting list is processed before exclusions, which means that if **the rerouted address, not the voter's balance address**, is in the exclusions list, that is the **one that must be added to the exclusions list**
 
 This is the format that the rerouting list understands:
-```json
+```
 {
     // Rerouted entries will be processed before exclusions!
     // If the rerouted destination is present in the exclusions list it will be excluded as expected
