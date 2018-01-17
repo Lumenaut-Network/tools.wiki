@@ -54,6 +54,14 @@ You will find the settings panel in the "File -> Settings" menu entry. The setti
 * Horizon connections settings: self explanatory if you know what you are doing, you must be able to reach the horizon database on your network. **WANRING** the password is saved in plain text in the ini file within the `data` folder, your local database ports should NEVER be accessible from the internet anyway.
 ![Settings](https://i.imgur.com/0izlZme.png)
 
+# Fetching the data
+Once you've selected your target network (TEST/LIVE), enter the pool's public address in the main window's related field and either use the button to get the data from Fed.network or your custom Horizon Node (if your horizon node is configured on a network different than the one you want to operate you will be warned).
+
+If everything goes well, you should see this:
+![Fetched Data](https://i.imgur.com/h8uFVsG.png)
+
+It's not time to push the big button and build a transaction plan!
+
 # Building a Transaction Plan
 The `Transaction Plan` serves as a snapshot point, once generated it will represent a plan of the amount you will pay to each voter, and who receives that money.
 
