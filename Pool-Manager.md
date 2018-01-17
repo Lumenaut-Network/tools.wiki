@@ -110,7 +110,7 @@ If you would rather edit an exclusions list manually you can follow this format:
 ## Rerouting List
 The rerouting list allows you to reroute a voter's account to a different payment destination. Someone might ask you for example to count their votes, but pay their inflation to a different address. Whether you want to offer this service or not is up to you. 
 
-**IMPORTANT NOTE** The rerouting list is processed before exclusions, which means that if **the rerouted address, not the voter's balance address**, is in the exclusions list, that is the **one that must be added to the exclusions list**
+**IMPORTANT NOTE** The rerouting list is processed before exclusions, which means that **the rerouted address, not the voter's balance address**, is the **one that must be added to the exclusions list**
 
 This is the format that the rerouting list understands:
 ```
@@ -136,4 +136,4 @@ When you are ready, press start and you'll begin to see the progress of the oper
 Execution might take a while, sit back, relax and follow the process. At the end of it you will see an important message:
 ![Execution results](https://i.imgur.com/KUKUXEX.png)
 
-The message tells you that it has saved the transaction results in a specific file. This is your operation report! It's good for archival purposes, but especially good in case the operations gets interrupted before being able to fully complete. This report file will be written even for partially executed transactions, and you can integrate its contents in the `exclusions` list to recover from incomplete transactions.
+The message tells you that it has saved the transaction results in a specific file. This is your operation report! It's good for archival purposes, but especially good in case the operations gets interrupted before being able to fully complete. This report file will be written even for partially executed transactions, and you can integrate its contents in the `exclusions` list to rebuilt the transaction plan and continue from where you were interrupted.
