@@ -85,6 +85,43 @@ Here is an overview of its interface:
 1. Save the exclusions list. Same functionality as the reroutes, if you have default exclusions you can permanently save them after you've made changes.
 1. Once you've built (or rebuilt) a new plan, its overview will appear here, showing you the total amount that will be distributed after the fees. It's should match the inflation amount you specified minus the fees for every voter. The `executed` transactions count will only update when you come back here from execution.
 
+## Exclusions List
+The exclusions list is an important tool, it allows you to specify accounts that should be excluded from payment. This comes in useful when you need to feed back `transaction results` into the planner to recover from a partial execution run.
+
+The `transaction results` file format that is saved at the end of each execution is already in the correct format that will be understood by the exclusions list, so you can simply copy and paste it in there
+
+If you would rather edit an exclusions list manually you can follow this format:
+```json
+{
+    // These nodes are all the exclusion list cares about.
+    // You can use a partial transaction result here to recover from a payment run that did not fully complete!
+    "entries": [
+        {
+            "destination": "GXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+        }
+    ]
+}
+```
+
+## Rerouting List
+The rerouting list allows you to reroute a voter's account to a different payment destination. Someone might ask you for example to count their votes, but pay their inflation to a different address. Whether you want to offer this service or not is up to you. 
+
+**IMPORTANT NOTE** The rerouting list is processed before exclusions, which means that if **the rerouted address, not the voter's balance address**, is in the exclusions list, that is the **one that must be added to the exclusions list**
+
+This is the format that the rerouting list understands:
+```json
+{
+    // Rerouted entries will be processed before exclusions!
+    // If the rerouted destination is present in the exclusions list it will be excluded as expected
+    "entries": [
+        {
+            "account": "GXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+            "reroute": "GXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+        }
+    ]
+}
+```
+
 # Executing a Transaction Plan
 So, you made it to the execution. Here you are just greeted with a friendly reminder that you should not attempt to forcibly interrupt the operation until it's completed, and given the last chance of going back to double check your transaction plan.
 
