@@ -1,3 +1,12 @@
+# Table of contents
+- [User Manual](#user-manual)
+- [Fetch required data](#fetch-required-data)
+  * [Main window](#main-window)
+  * [Settings](#settings)
+- [Fetching the data](#fetching-the-data)
+- [Building a Transaction Plan](#building-a-transaction-plan)
+- [Executing a Transaction Plan](#executing-a-transaction-plan)
+
 # User Manual
 The pool manager has a very specific workflow that you must adopt when using it, it can be broken down in the followind steps:
 1. Fetch inflation pool's data on voters, their balances and the pool's balance
