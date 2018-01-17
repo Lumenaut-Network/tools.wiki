@@ -86,4 +86,10 @@ Here is an overview of its interface:
 1. Once you've built (or rebuilt) a new plan, its overview will appear here, showing you the total amount that will be distributed after the fees. It's should match the inflation amount you specified minus the fees for every voter. The `executed` transactions count will only update when you come back here from execution.
 
 # Executing a Transaction Plan
+So, you made it to the execution. Here you are just greeted with a friendly reminder that you should not attempt to forcibly interrupt the operation until it's completed, and given the last chance of going back to double check your transaction plan.
 
+When you are ready, press start and you'll begin to see the progress of the operation. 
+
+Execution might take a while, sit back, relax and follow the process. At the end of it you will see an important message:
+![Execution results](https://i.imgur.com/KUKUXEX.png)
+![Execution](https://i.imgur.com/hODHXhw.png)
