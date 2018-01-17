@@ -46,12 +46,12 @@ In both cases the inflation pool's data is meant to follow this JSON structure:
 }
 ```
 ## Main window
+![Main window](https://i.imgur.com/ThXQQ4S.png)
 1. Retrieve data from Fed.network (uses an http connection to retrieve the json)
 1. Retrieve data from Horizon Node (uses a direct database connection, requires editing settings)
 1. Refresh pool's balance (uses the stellar SDK currently selected network type [TEST/LIVE])
 1. Build transaction plan (will only work once data has been retrieved)
 1. Status box, green means you're on the TEST network, red means you're LIVE. You will see the sum total of your data here.
-![Main window](https://i.imgur.com/ThXQQ4S.png)
 
 ## Settings
 You will find the settings panel in the "File -> Settings" menu entry. The settings you can edit are the following:
@@ -75,6 +75,7 @@ It's not time to push the big button and build a transaction plan!
 The `Transaction Plan` serves as a snapshot point, once generated it will represent a plan of the amount you will pay to each voter, and who receives that money. This allows us to recover from a partial execution if, for example, something as bad as losing internet connection happens while you're executing it. More on this later!
 
 Here is an overview of its interface:
+![Transaction Planner](https://i.imgur.com/jZQw8Id.png)
 1. Inflation amount: This field represents the amount of inflation you are paying, it's expressed in XLM and must be a decimal number, such as `123.0` or `123.23423`. Several checks are in place to make sure you can't screw this up by mistake (such as specifying an amount that's above the current pool's balance, or simply inputting the wrong text).
 1. Transaction builder: This is usually your second interaction in this window, once you've specified the inflation amount you'll want to build the transaction plan and check it's data (see #8 after you've built a plan)
 1. This is the signing key to execute the transactions, until you specify this you will not be able to execute.
@@ -83,7 +84,6 @@ Here is an overview of its interface:
 1. Save the current contents of the rerouting list. Useful if you always have the same reroutes and don't want to input them every time.
 1. Save the exclusions list. Same functionality as the reroutes, if you have default exclusions you can permanently save them after you've made changes.
 1. Once you've built (or rebuilt) a new plan, its overview will appear here, showing you the total amount that will be distributed after the fees. It's should match the inflation amount you specified minus the fees for every voter. The `executed` transactions count will only update when you come back here from execution.
-![Transaction Planner](https://i.imgur.com/jZQw8Id.png)
 
 # Executing a Transaction Plan
 
