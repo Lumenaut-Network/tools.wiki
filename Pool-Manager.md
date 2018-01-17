@@ -82,8 +82,7 @@ Here is an overview of its interface:
 1. Force the current plan to be saved to the data folder (**optional**, the plan is automatically saved when you push the "EXECUTE TRANSACTIONS" button)
 1. Save the current contents of the rerouting list. Useful if you always have the same reroutes and don't want to input them every time.
 1. Save the exclusions list. Same functionality as the reroutes, if you have default exclusions you can permanently save them after you've made changes.
-
-1.
+1. Once you've built (or rebuilt) a new plan, its overview will appear here, showing you the total amount that will be distributed after the fees. It's should match the inflation amount you specified minus the fees for every voter. The `executed` transactions count will only update when you come back here from execution.
 ![Transaction Planner](https://i.imgur.com/jZQw8Id.png)
 
 # Executing a Transaction Plan
