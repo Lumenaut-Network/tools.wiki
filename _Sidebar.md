@@ -1,7 +1,0 @@
-- [User Manual](#user-manual)
-- [Fetch required data](#fetch-required-data)
-  * [Main window](#main-window)
-  * [Settings](#settings)
-- [Fetching the data](#fetching-the-data)
-- [Building a Transaction Plan](#building-a-transaction-plan)
-- [Executing a Transaction Plan](#executing-a-transaction-plan)
