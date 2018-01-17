@@ -36,6 +36,14 @@ In both cases the inflation pool's data is meant to follow this JSON structure:
   } ]
 }
 ```
+## Main window
+1. Retrieve data from Fed.network (uses an http connection to retrieve the json)
+1. Retrieve data from Horizon Node (uses a direct database connection)
+3. Refresh pool's balance (uses the stellar SDK currently selected network type [TEST/LIVE])
+4. Build transaction plan (will only work once data has been retrieved)
+5. Status box, green means you're on the TEST network, red means you're LIVE. You will see the sum total of your data here.
+![Main window](https://i.imgur.com/ThXQQ4S.png)
+
 
 # Building a Transaction Plan
 The `Transaction Plan` serves as a snapshot point, once generated it will represent a plan of the amount you will pay to each voter, and who receives that money.
