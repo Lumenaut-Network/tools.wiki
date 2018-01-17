@@ -63,7 +63,7 @@ You will find the settings panel in the "File -> Settings" menu entry. The setti
 * Federation Network URL: in case it changes in the future, you can update it here.
 * Memo Text: this is the memo that will be set on every transaction on your behalf.
 * Fee: this is the network fee that Stellar requires for each operation, you cannot specify a value of less than 100 (hardcoded minimum at the time of writing). Knowing the fee is required to calculate proper payouts, since some accounts might have such a low balance that the operation minus the fee could end up being negative (you will be warned of such accounts).
-* Horizon connections settings: self explanatory if you know what you are doing, you must be able to reach the horizon database on your network. **WANRING** the password is saved in plain text in the ini file within the `data` folder, your local database ports should NEVER be accessible from the internet anyway.
+* Horizon connections settings: self explanatory if you know what you are doing, you must be able to reach the horizon database on your network. **WARNING** the password is saved in plain text in the ini file within the `data` folder, your local database ports should NEVER be accessible from the internet anyway.
 ![Settings](https://i.imgur.com/0izlZme.png)
 
 # Fetching the data
