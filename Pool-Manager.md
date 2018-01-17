@@ -89,7 +89,9 @@ Here is an overview of its interface:
 So, you made it to the execution. Here you are just greeted with a friendly reminder that you should not attempt to forcibly interrupt the operation until it's completed, and given the last chance of going back to double check your transaction plan.
 
 When you are ready, press start and you'll begin to see the progress of the operation. 
+![Execution](https://i.imgur.com/hODHXhw.png)
 
 Execution might take a while, sit back, relax and follow the process. At the end of it you will see an important message:
 ![Execution results](https://i.imgur.com/KUKUXEX.png)
-![Execution](https://i.imgur.com/hODHXhw.png)
+
+The message tells you that it has saved the transaction results in a specific file. This is your operation report! It's good for archival purposes, but especially good in case the operations gets interrupted before being able to fully complete. This report file will be written even for partially executed transactions, and you can integrate its contents in the `exclusions` list to recover from incomplete transactions.
